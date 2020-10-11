@@ -1,0 +1,37 @@
+Welcome to the reptest001 wiki!
+
+111  echo "# reptest001" >> README.md
+  112  git init
+  113  ls -arlt
+  114  git add README.md
+  115  git commit -m "first commit"
+  116  git config --global user.email "zhangbob428@gmail.com"
+  117  git commit -m "first commit"
+  118  Omit --global to set the identity only in this repository.
+  119  git add README.md
+  120  git status
+  121  git commit -m "first commit"
+  122  git config user.name zhangbob428
+  123  git config --global user.email "zhangbob428@gmail.com"
+  124  git add README.md
+  125  git commit -m "first commit"
+  126  history
+  127  vi README.md
+  128  git branch -M master
+  129  git remote add origin https://github.com/zhangbob428/reptest001.git
+  130  git push origin master
+  131  git status
+  132  ls -arlt
+  133  cat README.md
+  134  git add README.md
+  135  git commit -m "next commit"
+  136  git push origin master
+  137  history
+  138  git status
+  139  pwd
+  140  echo "test1" > test1.txt
+  141  git add test1.txt
+  142  git status
+  143  git push origin master
+
+  149  git push origin master
